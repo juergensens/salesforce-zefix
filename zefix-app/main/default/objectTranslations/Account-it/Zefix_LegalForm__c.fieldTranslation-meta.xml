@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>Forma giuridica secondo il registro di commercio.</help>
+    <label>Zefix Forma giuridica</label>
+    <name>Zefix_LegalForm__c</name>
+    <picklistValues>
+        <masterLabel>Sole proprietorship</masterLabel>
+        <translation>Ditta individuale</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>General Partnership</masterLabel>
+        <translation>Società in nome collettivo</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Corporation</masterLabel>
+        <translation>Società anonima</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Limited Liability Company</masterLabel>
+        <translation>Società a garanzia limitata</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cooperative</masterLabel>
+        <translation>Cooperativa</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Association</masterLabel>
+        <translation>Associazione</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Foundation</masterLabel>
+        <translation>Fondazione</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Public sector institution</masterLabel>
+        <translation>Istituto di diritto publico</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Branch</masterLabel>
+        <translation>Succursale</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Limited Partnership</masterLabel>
+        <translation>Società in accomandita</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Foreign branch</masterLabel>
+        <translation>Succursale estera</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Corporation with unlimited partners</masterLabel>
+        <translation>Società in accomandita per azioni</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Special legal form</masterLabel>
+        <translation>Natura giuridica particolare</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ownership in undivided shares</masterLabel>
+        <translation>Indivisione</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel
+    >Limited Partnership for collective investment schemes with a fixed capital</masterLabel>
+        <translation>Società di investimento a capitale fisso</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel
+    >Limited Partnership for collective investment schemes with a variable capital</masterLabel>
+        <translation>Società di investimento a capitale variabile</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel
+    >Limited Partnership for collective investment schemes</masterLabel>
+        <translation
+    >Società in accomandita per investimenti collettivi di capitale</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non commercial power of attorney</masterLabel>
+        <translation>Procura non commerciale</translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>67.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>Zefix Compare</masterLabel>
+    <description
+  >Compares name and address of the Account with the commercial register entry and returns per field whether the value is applied. Also lists all Zefix fields that will be written.</description>
+    <targets>
+        <target>lightning__FlowScreen</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__FlowScreen">
+            <property
+        name="recordId"
+        type="String"
+        label="Account Id"
+        required="true"
+        role="inputOnly"
+      />
+            <property
+        name="detailJson"
+        type="String"
+        label="Zefix Detail (JSON)"
+        description="Output 'Detail (JSON)' of the action 'Zefix: Get Company'."
+        required="true"
+        role="inputOnly"
+      />
+            <property
+        name="applyName"
+        type="Boolean"
+        label="Apply Business Name"
+        description="For the action 'Zefix: Update Account'."
+        role="outputOnly"
+      />
+            <property
+        name="applyAddress"
+        type="Boolean"
+        label="Apply Address"
+        description="For the action 'Zefix: Update Account'."
+        role="outputOnly"
+      />
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

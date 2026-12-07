@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>Ditte precedenti, separate da punto e virgola.</help>
+    <label>Zefix Ditte precedenti</label>
+    <name>Zefix_FormerNames__c</name>
+</CustomFieldTranslation>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>Nominalkapital gemäss Handelsregister, in der Kapitalwährung.</help>
+    <label>Zefix Kapital</label>
+    <name>Zefix_Capital__c</name>
+</CustomFieldTranslation>

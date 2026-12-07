@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Translations xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customLabels>
+        <label>Ditta</label>
+        <name>Zefix_BusinessName</name>
+    </customLabels>
+    <customLabels>
+        <label>I campi Zefix dell'account vengono sempre aggiornati.</label>
+        <name>Zefix_Compare_AlwaysUpdated</name>
+    </customLabels>
+    <customLabels>
+        <label>Indirizzo di fatturazione</label>
+        <name>Zefix_Compare_BillingAddress</name>
+    </customLabels>
+    <customLabels>
+        <label>Applica</label>
+        <name>Zefix_Compare_ColApply</name>
+    </customLabels>
+    <customLabels>
+        <label>Valore attuale dell'account</label>
+        <name>Zefix_Compare_ColCurrent</name>
+    </customLabels>
+    <customLabels>
+        <label>Campo</label>
+        <name>Zefix_Compare_ColField</name>
+    </customLabels>
+    <customLabels>
+        <label>Registro di commercio (Zefix)</label>
+        <name>Zefix_Compare_ColZefix</name>
+    </customLabels>
+    <customLabels>
+        <label>Prima sincronizzazione Zefix per questo account.</label>
+        <name>Zefix_Compare_FirstSync</name>
+    </customLabels>
+    <customLabels>
+        <label>Nascondi campi Zefix</label>
+        <name>Zefix_Compare_HideFields</name>
+    </customLabels>
+    <customLabels>
+        <label>identico</label>
+        <name>Zefix_Compare_Identical</name>
+    </customLabels>
+    <customLabels>
+        <label>Ultima sincronizzazione: {0}</label>
+        <name>Zefix_Compare_LastSync</name>
+    </customLabels>
+    <customLabels>
+        <label>Caricamento dell'anteprima</label>
+        <name>Zefix_Compare_Loading</name>
+    </customLabels>
+    <customLabels>
+        <label>Nessun dato Zefix trasmesso.</label>
+        <name>Zefix_Compare_NoData</name>
+    </customLabels>
+    <customLabels>
+        <label>Nessun ID account trasmesso.</label>
+        <name>Zefix_Compare_NoRecordId</name>
+    </customLabels>
+    <customLabels>
+        <label>Non è stato possibile caricare l'anteprima.</label>
+        <name>Zefix_Compare_PreviewFailed</name>
+    </customLabels>
+    <customLabels>
+        <label>Mostra campi Zefix ({0})</label>
+        <name>Zefix_Compare_ShowFields</name>
+    </customLabels>
+    <customLabels>
+        <label
+    >Stato nel registro di commercio: {0}. Nome e indirizzo non vengono preselezionati.</label>
+        <name>Zefix_Compare_StatusWarning</name>
+    </customLabels>
+    <customLabels>
+        <label>Manca l'EHRAID.</label>
+        <name>Zefix_Error_EhraidMissing</name>
+    </customLabels>
+    <customLabels>
+        <label>La risposta di Zefix è vuota.</label>
+        <name>Zefix_Error_EmptyResponse</name>
+    </customLabels>
+    <customLabels>
+        <label>Zefix ha risposto con HTTP {0} {1}: {2}</label>
+        <name>Zefix_Error_Http</name>
+    </customLabels>
+    <customLabels>
+        <label>La risposta di Zefix non è un JSON valido: {0}</label>
+        <name>Zefix_Error_InvalidJson</name>
+    </customLabels>
+    <customLabels>
+        <label>La ditta manca o ha meno di {0} caratteri.</label>
+        <name>Zefix_Error_NameTooShort</name>
+    </customLabels>
+    <customLabels>
+        <label>La risposta di Zefix non contiene alcuna impresa.</label>
+        <name>Zefix_Error_NoCompany</name>
+    </customLabels>
+    <customLabels>
+        <label>Ignorati per mancanza di diritti di modifica: {0}</label>
+        <name>Zefix_Error_SkippedFields</name>
+    </customLabels>
+    <customLabels>
+        <label>Manca l'IDI.</label>
+        <name>Zefix_Error_UidMissing</name>
+    </customLabels>
+    <customLabels>
+        <label>La risposta di Zefix ha un formato inatteso.</label>
+        <name>Zefix_Error_UnexpectedFormat</name>
+    </customLabels>
+    <customLabels>
+        <label>Non è stato possibile leggere la risposta di Zefix.</label>
+        <name>Zefix_Error_Unreadable</name>
+    </customLabels>
+    <customLabels>
+        <label>Confrontare e applicare i valori</label>
+        <name>Zefix_Flow_CompareTitle</name>
+    </customLabels>
+    <customLabels>
+        <label>Non è stato possibile creare l'account.</label>
+        <name>Zefix_Flow_CreateFailed</name>
+    </customLabels>
+    <customLabels>
+        <label>Account creato con i dati del registro di commercio:</label>
+        <name>Zefix_Flow_Created</name>
+    </customLabels>
+    <customLabels>
+        <label>Non è stato possibile aggiornare l'account.</label>
+        <name>Zefix_Flow_UpdateFailed</name>
+    </customLabels>
+    <customLabels>
+        <label>Forma giuridica</label>
+        <name>Zefix_LegalForm</name>
+    </customLabels>
+    <customLabels>
+        <label>Apri</label>
+        <name>Zefix_Open</name>
+    </customLabels>
+    <customLabels>
+        <label
+    >Nessuna impresa trovata. Modificare il termine di ricerca o continuare senza dati Zefix.</label>
+        <name>Zefix_Picker_Empty</name>
+    </customLabels>
+    <customLabels>
+        <label>{0} risultati</label>
+        <name>Zefix_Picker_HitCount</name>
+    </customLabels>
+    <customLabels>
+        <label>1 risultato</label>
+        <name>Zefix_Picker_HitCountOne</name>
+    </customLabels>
+    <customLabels>
+        <label>Selezionare un'impresa.</label>
+        <name>Zefix_Picker_MissingSelection</name>
+    </customLabels>
+    <customLabels>
+        <label>Risultati nel registro di commercio</label>
+        <name>Zefix_Picker_Title</name>
+    </customLabels>
+    <customLabels>
+        <label>Casella postale</label>
+        <name>Zefix_PoBox</name>
+    </customLabels>
+    <customLabels>
+        <label>obbligatorio</label>
+        <name>Zefix_Required</name>
+    </customLabels>
+    <customLabels>
+        <label>Solo imprese attive</label>
+        <name>Zefix_Search_ActiveOnly</name>
+    </customLabels>
+    <customLabels>
+        <label>Interrogazione di Zefix</label>
+        <name>Zefix_Search_Busy</name>
+    </customLabels>
+    <customLabels>
+        <label>Ricercare</label>
+        <name>Zefix_Search_Button</name>
+    </customLabels>
+    <customLabels>
+        <label>Non è stato possibile caricare i dati dell'impresa.</label>
+        <name>Zefix_Search_DetailFailed</name>
+    </customLabels>
+    <customLabels>
+        <label>Caricamento dei dati dell'impresa …</label>
+        <name>Zefix_Search_DetailLoading</name>
+    </customLabels>
+    <customLabels>
+        <label
+    >I dati dell'impresa sono in fase di caricamento, attendere.</label>
+        <name>Zefix_Search_DetailPending</name>
+    </customLabels>
+    <customLabels>
+        <label>La ricerca in Zefix non è riuscita.</label>
+        <name>Zefix_Search_Failed</name>
+    </customLabels>
+    <customLabels>
+        <label>Ditta o IDI</label>
+        <name>Zefix_Search_InputLabel</name>
+    </customLabels>
+    <customLabels>
+        <label>Inserire almeno {0} caratteri.</label>
+        <name>Zefix_Search_MinLength</name>
+    </customLabels>
+    <customLabels>
+        <label>Cercare e selezionare un'impresa.</label>
+        <name>Zefix_Search_MissingSelection</name>
+    </customLabels>
+    <customLabels>
+        <label
+    >Ditta (min. 3 caratteri, * come carattere jolly) o IDI CHE-…</label>
+        <name>Zefix_Search_Placeholder</name>
+    </customLabels>
+    <customLabels>
+        <label>Selezionato: {0}</label>
+        <name>Zefix_Search_Selected</name>
+    </customLabels>
+    <customLabels>
+        <label>Cerca nel registro di commercio</label>
+        <name>Zefix_Search_Title</name>
+    </customLabels>
+    <customLabels>
+        <label>IDI {0} non trovato, ricerca per nome.</label>
+        <name>Zefix_Search_UidFallback</name>
+    </customLabels>
+    <customLabels>
+        <label>Zefix non conosce l'IDI {0}.</label>
+        <name>Zefix_Search_UidUnknown</name>
+    </customLabels>
+    <customLabels>
+        <label>Sede</label>
+        <name>Zefix_Seat</name>
+    </customLabels>
+    <customLabels>
+        <label>Stato</label>
+        <name>Zefix_Status</name>
+    </customLabels>
+    <customLabels>
+        <label>Attivo</label>
+        <name>Zefix_Status_Active</name>
+    </customLabels>
+    <customLabels>
+        <label>In liquidazione</label>
+        <name>Zefix_Status_BeingCancelled</name>
+    </customLabels>
+    <customLabels>
+        <label>Cancellata</label>
+        <name>Zefix_Status_Cancelled</name>
+    </customLabels>
+    <customLabels>
+        <label>IDI</label>
+        <name>Zefix_Uid</name>
+    </customLabels>
+    <quickActions>
+        <label>Zefix: Crea account</label>
+        <name>Zefix_Create_Account</name>
+    </quickActions>
+</Translations>

@@ -1,0 +1,58 @@
+<template>
+  <div class="slds-form-element">
+    <template lwc:if={displayLabel}>
+      <div
+        class="slds-grid slds-grid_vertical-align-center slds-m-bottom_x-small"
+      >
+        <span class="slds-form-element__label slds-m-bottom_none">
+          <template lwc:if={required}
+            ><abbr class="slds-required" title={labels.required}
+              >*</abbr
+            ></template
+          >
+          {displayLabel}
+        </span>
+        <template lwc:if={hasRows}>
+          <span
+            class="slds-col_bump-left slds-text-body_small slds-text-color_weak"
+            >{countLabel}</span
+          >
+        </template>
+      </div>
+    </template>
+
+    <template lwc:if={parseError}>
+      <div class="slds-notify slds-notify_alert slds-alert_error" role="alert">
+        <lightning-icon
+          icon-name="utility:error"
+          size="x-small"
+          variant="inverse"
+          class="slds-m-right_x-small"
+        ></lightning-icon>
+        <span>{parseError}</span>
+      </div>
+    </template>
+
+    <template lwc:if={showEmpty}>
+      <div
+        class="slds-box slds-box_small slds-theme_shade slds-text-align_center slds-text-color_weak"
+      >
+        {labels.pickerEmpty}
+      </div>
+    </template>
+
+    <template lwc:if={hasRows}>
+      <div class="picker-table">
+        <lightning-datatable
+          key-field="key"
+          data={rows}
+          columns={columns}
+          selected-rows={selectedKeys}
+          max-row-selection="1"
+          column-widths-mode="fixed"
+          onrowselection={handleRowSelection}
+        ></lightning-datatable>
+      </div>
+    </template>
+  </div>
+</template>

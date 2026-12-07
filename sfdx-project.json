@@ -1,0 +1,16 @@
+{
+  "packageDirectories": [
+    {
+      "path": "zefix-app",
+      "default": true,
+      "package": "Zefix for Salesforce",
+      "versionName": "Version 1.0",
+      "versionNumber": "1.0.0.NEXT",
+      "versionDescription": "Swiss commercial register (Zefix) for Accounts: create and sync Accounts with Screen Flows. UI in English, German, French and Italian."
+    }
+  ],
+  "name": "salesforce-zefix",
+  "namespace": "",
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "67.0"
+}

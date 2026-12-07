@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Zefix_LegalSeat__c</fullName>
+    <label>Zefix Seat</label>
+    <description
+  >Registered seat (municipality) according to the commercial register.</description>
+    <inlineHelpText
+  >Registered seat (municipality) according to the commercial register.</inlineHelpText>
+    <externalId>false</externalId>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackFeedHistory>false</trackFeedHistory>
+    <length>80</length>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

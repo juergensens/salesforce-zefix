@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help
+  >Testo delle ultime pubblicazioni FUSC (la più recente per prima), senza tag di formattazione.</help>
+    <label>Zefix Pubblicazioni FUSC</label>
+    <name>Zefix_SogcPublications__c</name>
+</CustomFieldTranslation>

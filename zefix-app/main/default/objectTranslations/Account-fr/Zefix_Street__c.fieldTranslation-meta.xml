@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help
+  >Adresse selon le registre du commerce : rue et numéro, le cas échéant c/o, case postale et supplément d'adresse.</help>
+    <label>Zefix Rue</label>
+    <name>Zefix_Street__c</name>
+</CustomFieldTranslation>

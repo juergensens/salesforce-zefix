@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Zefix_Purpose__c</fullName>
+    <label>Zefix Purpose</label>
+    <description>Purpose according to the commercial register.</description>
+    <inlineHelpText
+  >Purpose according to the commercial register.</inlineHelpText>
+    <externalId>false</externalId>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackFeedHistory>false</trackFeedHistory>
+    <length>10000</length>
+    <type>LongTextArea</type>
+    <visibleLines>6</visibleLines>
+</CustomField>

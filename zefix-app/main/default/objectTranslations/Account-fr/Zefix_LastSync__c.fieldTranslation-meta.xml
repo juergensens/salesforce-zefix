@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>Date et heure de la dernière synchronisation avec Zefix.</help>
+    <label>Zefix Synchronisé le</label>
+    <name>Zefix_LastSync__c</name>
+</CustomFieldTranslation>

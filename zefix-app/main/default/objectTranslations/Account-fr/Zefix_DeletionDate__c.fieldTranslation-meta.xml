@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help
+  >Date de la radiation du registre du commerce, si l'inscription n'est plus active.</help>
+    <label>Zefix Date de radiation</label>
+    <name>Zefix_DeletionDate__c</name>
+</CustomFieldTranslation>

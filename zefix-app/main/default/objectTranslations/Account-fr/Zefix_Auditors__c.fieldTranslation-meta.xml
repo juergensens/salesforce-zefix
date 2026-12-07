@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>Organe(s) de révision inscrit(s), séparés par un point-virgule.</help>
+    <label>Zefix Organe de révision</label>
+    <name>Zefix_Auditors__c</name>
+</CustomFieldTranslation>

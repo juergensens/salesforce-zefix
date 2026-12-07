@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>Eingetragene Revisionsstelle(n), durch Semikolon getrennt.</help>
+    <label>Zefix Revisionsstelle</label>
+    <name>Zefix_Auditors__c</name>
+</CustomFieldTranslation>

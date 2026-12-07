@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>Rechtsform gemäss Handelsregister.</help>
+    <label>Zefix Rechtsform</label>
+    <name>Zefix_LegalForm__c</name>
+    <picklistValues>
+        <masterLabel>Sole proprietorship</masterLabel>
+        <translation>Einzelunternehmen</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>General Partnership</masterLabel>
+        <translation>Kollektivgesellschaft</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Corporation</masterLabel>
+        <translation>Aktiengesellschaft</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Limited Liability Company</masterLabel>
+        <translation>Gesellschaft mit beschränkter Haftung</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cooperative</masterLabel>
+        <translation>Genossenschaft</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Association</masterLabel>
+        <translation>Verein</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Foundation</masterLabel>
+        <translation>Stiftung</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Public sector institution</masterLabel>
+        <translation>Institut des öffentlichen Rechts</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Branch</masterLabel>
+        <translation>Zweigniederlassung</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Limited Partnership</masterLabel>
+        <translation>Kommanditgesellschaft</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Foreign branch</masterLabel>
+        <translation>Zweigniederlassung einer ausl. Gesellschaft</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Corporation with unlimited partners</masterLabel>
+        <translation>Kommanditaktiengesellschaft</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Special legal form</masterLabel>
+        <translation>Besondere Rechtsform</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ownership in undivided shares</masterLabel>
+        <translation>Gemeinderschaft</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel
+    >Limited Partnership for collective investment schemes with a fixed capital</masterLabel>
+        <translation>Investmentgesellschaft mit festem Kapital</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel
+    >Limited Partnership for collective investment schemes with a variable capital</masterLabel>
+        <translation>Investmentgesellschaft mit variablem Kapital</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel
+    >Limited Partnership for collective investment schemes</masterLabel>
+        <translation
+    >Kommanditgesellschaft für kollektive Kapitalanlagen</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non commercial power of attorney</masterLabel>
+        <translation>Nichtkaufmännische Prokura</translation>
+    </picklistValues>
+</CustomFieldTranslation>

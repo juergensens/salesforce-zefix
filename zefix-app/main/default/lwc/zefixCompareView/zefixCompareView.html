@@ -1,0 +1,129 @@
+<template>
+  <template lwc:if={loading}>
+    <div class="slds-is-relative loading">
+      <lightning-spinner
+        alternative-text={labels.compareLoading}
+        size="small"
+      ></lightning-spinner>
+    </div>
+  </template>
+
+  <template lwc:if={error}>
+    <div class="slds-notify slds-notify_alert slds-alert_error" role="alert">
+      <lightning-icon
+        icon-name="utility:error"
+        size="x-small"
+        variant="inverse"
+        class="slds-m-right_x-small"
+      ></lightning-icon>
+      <span>{error}</span>
+    </div>
+  </template>
+
+  <template lwc:if={hasOverrides}>
+    <template lwc:if={statusWarning}>
+      <div
+        class="slds-notify slds-notify_alert slds-alert_warning slds-m-bottom_small"
+        role="alert"
+      >
+        <lightning-icon
+          icon-name="utility:warning"
+          size="x-small"
+          class="slds-m-right_x-small"
+        ></lightning-icon>
+        <span>{statusWarning}</span>
+      </div>
+    </template>
+
+    <table
+      class="slds-table slds-table_cell-buffer slds-table_bordered compare-table"
+    >
+      <thead>
+        <tr class="slds-line-height_reset">
+          <th scope="col">{labels.compareColField}</th>
+          <th scope="col">{labels.compareColCurrent}</th>
+          <th scope="col">{labels.compareColZefix}</th>
+          <th scope="col" class="apply-col">{labels.compareColApply}</th>
+        </tr>
+      </thead>
+      <tbody>
+        <template for:each={overrides} for:item="o">
+          <tr key={o.key} class={o.rowClass}>
+            <th scope="row" data-label={labels.compareColField}>{o.label}</th>
+            <td data-label={labels.compareColCurrent} class="slds-cell-wrap">
+              {o.current}
+            </td>
+            <td data-label={labels.compareColZefix} class="slds-cell-wrap">
+              {o.proposed}
+            </td>
+            <td data-label={labels.compareColApply} class="apply-col">
+              <template lwc:if={o.identical}>
+                <span class="slds-text-color_weak"
+                  ><lightning-icon
+                    icon-name="utility:check"
+                    size="xx-small"
+                    class="slds-m-right_xx-small"
+                  ></lightning-icon
+                  >{labels.compareIdentical}</span
+                >
+              </template>
+              <template lwc:elseif={o.available}>
+                <lightning-input
+                  type="checkbox"
+                  variant="label-hidden"
+                  label={o.label}
+                  data-key={o.key}
+                  checked={o.apply}
+                  onchange={handleToggle}
+                ></lightning-input>
+              </template>
+              <template lwc:else>
+                <span class="slds-text-color_weak">–</span>
+              </template>
+            </td>
+          </tr>
+        </template>
+      </tbody>
+    </table>
+
+    <p class="slds-text-body_small slds-text-color_weak slds-m-top_x-small">
+      {labels.compareAlwaysUpdated} {syncHint}
+    </p>
+
+    <button
+      class="slds-button slds-button_reset slds-text-link slds-m-top_small"
+      type="button"
+      onclick={toggleDetails}
+    >
+      <lightning-icon
+        icon-name={detailsIcon}
+        size="xx-small"
+        class="slds-m-right_xx-small"
+      ></lightning-icon>
+      {detailsLabel}
+    </button>
+
+    <template lwc:if={showDetails}>
+      <dl class="slds-dl_horizontal slds-m-top_x-small details">
+        <template for:each={zefixFields} for:item="f">
+          <dt
+            key={f.apiName}
+            class="slds-dl_horizontal__label slds-text-color_weak slds-truncate"
+            title={f.label}
+          >
+            {f.label}
+          </dt>
+          <dd key={f.value} class="slds-dl_horizontal__detail">
+            <template lwc:if={f.isUrl}>
+              <a href={f.value} target="_blank" rel="noopener">{f.value}</a>
+            </template>
+            <template lwc:elseif={f.isLong}>
+              <div class="long-text">{f.value}</div>
+            </template>
+            <template lwc:else>{f.value}</template>
+          </dd>
+        </template>
+      </dl>
+    </template>
+  </template>
+</template>

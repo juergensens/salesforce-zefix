@@ -1,0 +1,15 @@
+{
+  "orgName": "Zefix for Salesforce",
+  "edition": "Developer",
+  "language": "de",
+  "country": "CH",
+  "features": ["StateAndCountryPicklist"],
+  "settings": {
+    "lightningExperienceSettings": {
+      "enableS1DesktopEnabled": true
+    },
+    "languageSettings": {
+      "enableTranslationWorkbench": true
+    }
+  }
+}

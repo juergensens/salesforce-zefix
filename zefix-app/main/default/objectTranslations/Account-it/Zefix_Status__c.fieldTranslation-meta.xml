@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>Stato dell'iscrizione nel registro di commercio.</help>
+    <label>Zefix Stato RC</label>
+    <name>Zefix_Status__c</name>
+    <picklistValues>
+        <masterLabel>Active</masterLabel>
+        <translation>Attivo</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>In liquidation</masterLabel>
+        <translation>In liquidazione</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Deleted</masterLabel>
+        <translation>Cancellata</translation>
+    </picklistValues>
+</CustomFieldTranslation>

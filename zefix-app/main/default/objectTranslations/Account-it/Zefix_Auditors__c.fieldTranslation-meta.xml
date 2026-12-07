@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>Ufficio/i di revisione iscritto/i, separati da punto e virgola.</help>
+    <label>Zefix Ufficio di revisione</label>
+    <name>Zefix_Auditors__c</name>
+</CustomFieldTranslation>

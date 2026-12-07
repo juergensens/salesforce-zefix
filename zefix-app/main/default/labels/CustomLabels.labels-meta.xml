@@ -1,0 +1,494 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>Zefix_BusinessName</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>BusinessName</shortDescription>
+        <value>Business name</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Compare_AlwaysUpdated</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Compare AlwaysUpdated</shortDescription>
+        <value>The Zefix fields of the Account are always updated.</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Compare_BillingAddress</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Compare BillingAddress</shortDescription>
+        <value>Billing address</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Compare_ColApply</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Compare ColApply</shortDescription>
+        <value>Apply</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Compare_ColCurrent</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Compare ColCurrent</shortDescription>
+        <value>Current value in Account</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Compare_ColField</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Compare ColField</shortDescription>
+        <value>Field</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Compare_ColZefix</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Compare ColZefix</shortDescription>
+        <value>Commercial register (Zefix)</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Compare_FirstSync</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Compare FirstSync</shortDescription>
+        <value>First Zefix sync for this Account.</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Compare_HideFields</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Compare HideFields</shortDescription>
+        <value>Hide Zefix fields</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Compare_Identical</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Compare Identical</shortDescription>
+        <value>identical</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Compare_LastSync</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Compare LastSync</shortDescription>
+        <value>Last sync: {0}</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Compare_Loading</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Compare Loading</shortDescription>
+        <value>Loading preview</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Compare_NoData</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Compare NoData</shortDescription>
+        <value>No Zefix data provided.</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Compare_NoRecordId</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Compare NoRecordId</shortDescription>
+        <value>No Account Id provided.</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Compare_PreviewFailed</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Compare PreviewFailed</shortDescription>
+        <value>The preview could not be loaded.</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Compare_ShowFields</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Compare ShowFields</shortDescription>
+        <value>Show Zefix fields ({0})</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Compare_StatusWarning</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Compare StatusWarning</shortDescription>
+        <value
+    >Commercial register status: {0}. Name and address are not preselected.</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Error_EhraidMissing</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error EhraidMissing</shortDescription>
+        <value>EHRAID is missing.</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Error_EmptyResponse</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error EmptyResponse</shortDescription>
+        <value>The Zefix response is empty.</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Error_Http</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error Http</shortDescription>
+        <value>Zefix responded with HTTP {0} {1}: {2}</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Error_InvalidJson</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error InvalidJson</shortDescription>
+        <value>The Zefix response is not valid JSON: {0}</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Error_NameTooShort</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error NameTooShort</shortDescription>
+        <value>Business name is missing or shorter than {0} characters.</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Error_NoCompany</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error NoCompany</shortDescription>
+        <value>The Zefix response contains no company.</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Error_SkippedFields</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error SkippedFields</shortDescription>
+        <value>Skipped without edit access: {0}</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Error_UidMissing</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error UidMissing</shortDescription>
+        <value>UID is missing.</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Error_UnexpectedFormat</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error UnexpectedFormat</shortDescription>
+        <value>The Zefix response has an unexpected format.</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Error_Unreadable</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error Unreadable</shortDescription>
+        <value>The Zefix response could not be read.</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Flow_CompareTitle</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Flow CompareTitle</shortDescription>
+        <value>Compare and apply values</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Flow_CreateFailed</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Flow CreateFailed</shortDescription>
+        <value>The Account could not be created.</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Flow_Created</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Flow Created</shortDescription>
+        <value>Account created with data from the commercial register:</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Flow_UpdateFailed</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Flow UpdateFailed</shortDescription>
+        <value>The Account could not be updated.</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_LegalForm</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LegalForm</shortDescription>
+        <value>Legal form</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Open</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Open</shortDescription>
+        <value>Open</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Picker_Empty</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Picker Empty</shortDescription>
+        <value
+    >No company found. Adjust the search term or continue without Zefix data.</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Picker_HitCount</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Picker HitCount</shortDescription>
+        <value>{0} hits</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Picker_HitCountOne</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Picker HitCountOne</shortDescription>
+        <value>1 hit</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Picker_MissingSelection</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Picker MissingSelection</shortDescription>
+        <value>Please select a company.</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Picker_Title</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Picker Title</shortDescription>
+        <value>Hits in the commercial register</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_PoBox</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PoBox</shortDescription>
+        <value>PO Box</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Required</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Required</shortDescription>
+        <value>required</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Search_ActiveOnly</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Search ActiveOnly</shortDescription>
+        <value>Active companies only</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Search_Busy</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Search Busy</shortDescription>
+        <value>Querying Zefix</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Search_Button</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Search Button</shortDescription>
+        <value>Search</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Search_DetailFailed</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Search DetailFailed</shortDescription>
+        <value>The company data could not be loaded.</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Search_DetailLoading</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Search DetailLoading</shortDescription>
+        <value>Loading company data …</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Search_DetailPending</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Search DetailPending</shortDescription>
+        <value>The company data is still loading, please wait.</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Search_Failed</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Search Failed</shortDescription>
+        <value>The Zefix search failed.</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Search_InputLabel</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Search InputLabel</shortDescription>
+        <value>Business name or UID</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Search_MinLength</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Search MinLength</shortDescription>
+        <value>Enter at least {0} characters.</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Search_MissingSelection</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Search MissingSelection</shortDescription>
+        <value>Please search for and select a company.</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Search_Placeholder</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Search Placeholder</shortDescription>
+        <value
+    >Business name (min. 3 characters, * as wildcard) or UID CHE-…</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Search_Selected</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Search Selected</shortDescription>
+        <value>Selected: {0}</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Search_Title</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Search Title</shortDescription>
+        <value>Search the commercial register</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Search_UidFallback</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Search UidFallback</shortDescription>
+        <value>UID {0} not found, searching by name.</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Search_UidUnknown</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Search UidUnknown</shortDescription>
+        <value>Zefix does not know the UID {0}.</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Seat</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Seat</shortDescription>
+        <value>Seat</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Status</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Status</shortDescription>
+        <value>Status</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Status_Active</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Status Active</shortDescription>
+        <value>Active</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Status_BeingCancelled</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Status BeingCancelled</shortDescription>
+        <value>In liquidation</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Status_Cancelled</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Status Cancelled</shortDescription>
+        <value>Deleted</value>
+    </labels>
+    <labels>
+        <fullName>Zefix_Uid</fullName>
+        <categories>Zefix</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Uid</shortDescription>
+        <value>UID</value>
+    </labels>
+</CustomLabels>

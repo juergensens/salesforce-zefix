@@ -1,0 +1,7 @@
+.busy {
+  min-height: 3rem;
+}
+
+.search-row lightning-button {
+  margin-bottom: 1px;
+}

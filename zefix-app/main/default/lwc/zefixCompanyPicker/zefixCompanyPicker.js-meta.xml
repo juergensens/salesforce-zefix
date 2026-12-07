@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>67.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>Zefix Company Picker</masterLabel>
+    <description
+  >Shows the hits of a Zefix company search as a table and returns the selected company (EHRAID, UID, name) to the flow.</description>
+    <targets>
+        <target>lightning__FlowScreen</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__FlowScreen">
+            <property
+        name="searchResultJson"
+        type="String"
+        label="Search Result (JSON)"
+        description="Output 'Results (JSON)' of the action 'Zefix: Search Companies'."
+        role="inputOnly"
+      />
+            <property
+        name="label"
+        type="String"
+        label="Label"
+        description="Leave empty for the translated default text."
+        role="inputOnly"
+      />
+            <property
+        name="autoSelectSingle"
+        type="Boolean"
+        label="Preselect Single Hit"
+        description="Selects the company automatically when there is exactly one hit."
+        default="true"
+        role="inputOnly"
+      />
+            <property
+        name="required"
+        type="Boolean"
+        label="Selection Required"
+        description="Blocks Next until a company is selected."
+        default="true"
+        role="inputOnly"
+      />
+            <property
+        name="messageWhenValueMissing"
+        type="String"
+        label="Error Message Without Selection"
+        description="Leave empty for the translated default text."
+        role="inputOnly"
+      />
+            <property
+        name="selectedEhraid"
+        type="String"
+        label="Selected EHRAID"
+        description="For the action 'Zefix: Get Company'."
+        role="outputOnly"
+      />
+            <property
+        name="selectedUid"
+        type="String"
+        label="Selected UID"
+        description="Formatted as CHE-xxx.xxx.xxx."
+        role="outputOnly"
+      />
+            <property
+        name="selectedName"
+        type="String"
+        label="Selected Business Name"
+        role="outputOnly"
+      />
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

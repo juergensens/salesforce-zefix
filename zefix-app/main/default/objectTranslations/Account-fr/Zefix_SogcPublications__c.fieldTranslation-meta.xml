@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help
+  >Texte des dernières publications FOSC (la plus récente en premier), sans balises de mise en forme.</help>
+    <label>Zefix Publications FOSC</label>
+    <name>Zefix_SogcPublications__c</name>
+</CustomFieldTranslation>

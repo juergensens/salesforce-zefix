@@ -1,0 +1,3 @@
+# prettier-plugin-xml formats the text of <flow> elements as Flow code and appends ";",
+# which breaks flowAccesses in permission sets.
+**/permissionsets/**

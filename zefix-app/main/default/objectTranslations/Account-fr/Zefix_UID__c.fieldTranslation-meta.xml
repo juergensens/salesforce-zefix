@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help
+  >Numéro d'identification des entreprises (IDE) selon Zefix, format CHE-xxx.xxx.xxx.</help>
+    <label>Zefix IDE</label>
+    <name>Zefix_UID__c</name>
+</CustomFieldTranslation>

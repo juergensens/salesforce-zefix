@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>Kanton des Handelsregisteramts.</help>
+    <label>Zefix Kanton</label>
+    <name>Zefix_Canton__c</name>
+    <picklistValues>
+        <masterLabel>Aargau</masterLabel>
+        <translation>Aargau</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Appenzell Innerrhoden</masterLabel>
+        <translation>Appenzell Innerrhoden</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Appenzell Ausserrhoden</masterLabel>
+        <translation>Appenzell Ausserrhoden</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bern</masterLabel>
+        <translation>Bern</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Basel-Landschaft</masterLabel>
+        <translation>Basel-Landschaft</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Basel-Stadt</masterLabel>
+        <translation>Basel-Stadt</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Freiburg</masterLabel>
+        <translation>Freiburg</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Geneva</masterLabel>
+        <translation>Genf</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Glarus</masterLabel>
+        <translation>Glarus</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Graubünden</masterLabel>
+        <translation>Graubünden</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jura</masterLabel>
+        <translation>Jura</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Luzern</masterLabel>
+        <translation>Luzern</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Neuchâtel</masterLabel>
+        <translation>Neuenburg</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nidwalden</masterLabel>
+        <translation>Nidwalden</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Obwalden</masterLabel>
+        <translation>Obwalden</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>St. Gallen</masterLabel>
+        <translation>St. Gallen</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Schaffhausen</masterLabel>
+        <translation>Schaffhausen</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Solothurn</masterLabel>
+        <translation>Solothurn</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Schwyz</masterLabel>
+        <translation>Schwyz</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Thurgau</masterLabel>
+        <translation>Thurgau</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ticino</masterLabel>
+        <translation>Tessin</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Uri</masterLabel>
+        <translation>Uri</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vaud</masterLabel>
+        <translation>Waadt</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Valais</masterLabel>
+        <translation>Wallis</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Zug</masterLabel>
+        <translation>Zug</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Zürich</masterLabel>
+        <translation>Zürich</translation>
+    </picklistValues>
+</CustomFieldTranslation>

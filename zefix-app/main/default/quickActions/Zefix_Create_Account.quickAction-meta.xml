@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description
+  >Search the commercial register and create the company as a new Account.</description>
+    <flowDefinition>Zefix_Create_Account</flowDefinition>
+    <label>Zefix: Create Account</label>
+    <optionsCreateFeedItem>false</optionsCreateFeedItem>
+    <type>Flow</type>
+</QuickAction>

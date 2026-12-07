@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Zefix_LastSogcDate__c</fullName>
+    <label>Zefix Last SOGC Publication</label>
+    <description
+  >Date of the latest publication in the Swiss Official Gazette of Commerce (SOGC).</description>
+    <inlineHelpText
+  >Date of the latest publication in the Swiss Official Gazette of Commerce (SOGC).</inlineHelpText>
+    <externalId>false</externalId>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Date</type>
+</CustomField>

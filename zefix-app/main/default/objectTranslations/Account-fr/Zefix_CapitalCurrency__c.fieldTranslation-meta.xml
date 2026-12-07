@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>Monnaie ISO du capital nominal, en général CHF.</help>
+    <label>Zefix Monnaie du capital</label>
+    <name>Zefix_CapitalCurrency__c</name>
+</CustomFieldTranslation>

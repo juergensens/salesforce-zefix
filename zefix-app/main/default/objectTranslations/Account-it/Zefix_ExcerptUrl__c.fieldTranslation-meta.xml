@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help
+  >Link all'estratto dell'ufficio cantonale del registro di commercio.</help>
+    <label>Zefix Estratto cantonale</label>
+    <name>Zefix_ExcerptUrl__c</name>
+</CustomFieldTranslation>

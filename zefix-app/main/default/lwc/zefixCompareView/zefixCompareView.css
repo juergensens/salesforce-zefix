@@ -1,0 +1,62 @@
+.loading {
+  min-height: 4rem;
+}
+
+.compare-table th[scope="row"] {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.apply-col {
+  width: 7.5rem;
+  text-align: center;
+}
+
+.apply-col lightning-input {
+  display: inline-block;
+}
+
+tr.conflict td[data-label="Zefix"] {
+  background: var(--slds-g-color-warning-base-90, #fef3d3);
+}
+
+.details .slds-dl_horizontal__label {
+  width: 30%;
+  padding-right: 0.5rem;
+}
+
+.details .slds-dl_horizontal__detail {
+  width: 70%;
+  margin-bottom: 0.25rem;
+  overflow-wrap: anywhere;
+}
+
+.long-text {
+  white-space: pre-line;
+  max-height: 12rem;
+  overflow: auto;
+  padding: 0.25rem 0.5rem;
+  background: var(--slds-g-color-neutral-base-95, #f3f3f3);
+  border-radius: var(--slds-g-radius-border-2, 0.25rem);
+}
+
+@media (max-width: 40rem) {
+  .compare-table thead {
+    display: none;
+  }
+  .compare-table tr {
+    display: block;
+    border-bottom: 1px solid var(--slds-g-color-border-base-1, #e5e5e5);
+    padding: 0.5rem 0;
+  }
+  .compare-table th[scope="row"],
+  .compare-table td {
+    display: block;
+    width: auto;
+    text-align: left;
+  }
+  .compare-table td::before {
+    content: attr(data-label) ": ";
+    color: var(--slds-g-color-neutral-base-50, #747474);
+  }
+}

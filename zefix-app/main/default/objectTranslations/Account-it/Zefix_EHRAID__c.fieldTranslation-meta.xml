@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help
+  >ID dell'Ufficio federale del registro di commercio (UFRC) in Zefix. Chiave stabile per il link Zefix e la sincronizzazione.</help>
+    <label>Zefix UFRC-ID</label>
+    <name>Zefix_EHRAID__c</name>
+</CustomFieldTranslation>

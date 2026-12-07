@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help
+  >Code de la forme juridique fourni par Zefix (legalForm.uid, p. ex. 0106).</help>
+    <label>Zefix Code de la forme juridique</label>
+    <name>Zefix_LegalFormCode__c</name>
+</CustomFieldTranslation>

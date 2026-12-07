@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Zefix_Link__c</fullName>
+    <label>Zefix Link</label>
+    <description
+  >Opens the entry on zefix.ch in the user's language.</description>
+    <inlineHelpText
+  >Opens the entry on zefix.ch in the user's language.</inlineHelpText>
+    <externalId>false</externalId>
+    <formula>IF(ISBLANK(Zefix_EHRAID__c) &amp;&amp; ISBLANK(Zefix_UID__c), NULL,
+  HYPERLINK(
+    'https://www.zefix.ch/' &amp;
+    CASE(LEFT(TEXT($User.LanguageLocaleKey), 2), 'fr', 'fr', 'it', 'it', 'en', 'en', 'de') &amp;
+    IF(NOT(ISBLANK(Zefix_EHRAID__c)),
+      '/search/entity/list/firm/' &amp; TEXT(Zefix_EHRAID__c),
+      '/search/entity/list?name=' &amp; SUBSTITUTE(SUBSTITUTE(Zefix_UID__c, '.', ''), '-', '') &amp; '&amp;directLink=true'),
+    'Zefix'))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

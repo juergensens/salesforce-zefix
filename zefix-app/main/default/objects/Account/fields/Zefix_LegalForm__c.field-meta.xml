@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Zefix_LegalForm__c</fullName>
+    <label>Zefix Legal Form</label>
+    <description>Legal form according to the commercial register.</description>
+    <inlineHelpText
+  >Legal form according to the commercial register.</inlineHelpText>
+    <externalId>false</externalId>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>SOLE_PROPRIETORSHIP</fullName>
+                <default>false</default>
+                <label>Sole proprietorship</label>
+            </value>
+            <value>
+                <fullName>GENERAL_PARTNERSHIP</fullName>
+                <default>false</default>
+                <label>General Partnership</label>
+            </value>
+            <value>
+                <fullName>CORPORATION</fullName>
+                <default>false</default>
+                <label>Corporation</label>
+            </value>
+            <value>
+                <fullName>LIMITED_LIABILITY_COMPANY</fullName>
+                <default>false</default>
+                <label>Limited Liability Company</label>
+            </value>
+            <value>
+                <fullName>COOPERATIVE</fullName>
+                <default>false</default>
+                <label>Cooperative</label>
+            </value>
+            <value>
+                <fullName>ASSOCIATION</fullName>
+                <default>false</default>
+                <label>Association</label>
+            </value>
+            <value>
+                <fullName>FOUNDATION</fullName>
+                <default>false</default>
+                <label>Foundation</label>
+            </value>
+            <value>
+                <fullName>PUBLIC_LAW_INSTITUTION</fullName>
+                <default>false</default>
+                <label>Public sector institution</label>
+            </value>
+            <value>
+                <fullName>BRANCH</fullName>
+                <default>false</default>
+                <label>Branch</label>
+            </value>
+            <value>
+                <fullName>LIMITED_PARTNERSHIP</fullName>
+                <default>false</default>
+                <label>Limited Partnership</label>
+            </value>
+            <value>
+                <fullName>FOREIGN_BRANCH</fullName>
+                <default>false</default>
+                <label>Foreign branch</label>
+            </value>
+            <value>
+                <fullName>PARTNERSHIP_LIMITED_BY_SHARES</fullName>
+                <default>false</default>
+                <label>Corporation with unlimited partners</label>
+            </value>
+            <value>
+                <fullName>SPECIAL_LEGAL_FORM</fullName>
+                <default>false</default>
+                <label>Special legal form</label>
+            </value>
+            <value>
+                <fullName>UNDIVIDED_OWNERSHIP</fullName>
+                <default>false</default>
+                <label>Ownership in undivided shares</label>
+            </value>
+            <value>
+                <fullName>SICAF</fullName>
+                <default>false</default>
+                <label
+        >Limited Partnership for collective investment schemes with a fixed capital</label>
+            </value>
+            <value>
+                <fullName>SICAV</fullName>
+                <default>false</default>
+                <label
+        >Limited Partnership for collective investment schemes with a variable capital</label>
+            </value>
+            <value>
+                <fullName>LP_COLLECTIVE_INVESTMENT</fullName>
+                <default>false</default>
+                <label
+        >Limited Partnership for collective investment schemes</label>
+            </value>
+            <value>
+                <fullName>NON_COMMERCIAL_PROXY</fullName>
+                <default>false</default>
+                <label>Non commercial power of attorney</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

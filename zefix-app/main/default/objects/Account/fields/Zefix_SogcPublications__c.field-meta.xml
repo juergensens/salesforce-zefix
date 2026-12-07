@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Zefix_SogcPublications__c</fullName>
+    <label>Zefix SOGC Publications</label>
+    <description
+  >Text of the latest SOGC publications (newest first), without formatting tags.</description>
+    <inlineHelpText
+  >Text of the latest SOGC publications (newest first), without formatting tags.</inlineHelpText>
+    <externalId>false</externalId>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackFeedHistory>false</trackFeedHistory>
+    <length>32000</length>
+    <type>LongTextArea</type>
+    <visibleLines>10</visibleLines>
+</CustomField>

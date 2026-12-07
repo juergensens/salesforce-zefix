@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>Cantone dell'ufficio del registro di commercio.</help>
+    <label>Zefix Cantone</label>
+    <name>Zefix_Canton__c</name>
+    <picklistValues>
+        <masterLabel>Aargau</masterLabel>
+        <translation>Argovia</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Appenzell Innerrhoden</masterLabel>
+        <translation>Appenzello Interno</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Appenzell Ausserrhoden</masterLabel>
+        <translation>Appenzello Esterno</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bern</masterLabel>
+        <translation>Berna</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Basel-Landschaft</masterLabel>
+        <translation>Basilea Campagna</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Basel-Stadt</masterLabel>
+        <translation>Basilea Città</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Freiburg</masterLabel>
+        <translation>Friburgo</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Geneva</masterLabel>
+        <translation>Ginevra</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Glarus</masterLabel>
+        <translation>Glarona</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Graubünden</masterLabel>
+        <translation>Grigioni</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jura</masterLabel>
+        <translation>Giura</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Luzern</masterLabel>
+        <translation>Lucerna</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Neuchâtel</masterLabel>
+        <translation>Neuchâtel</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nidwalden</masterLabel>
+        <translation>Nidvaldo</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Obwalden</masterLabel>
+        <translation>Obvaldo</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>St. Gallen</masterLabel>
+        <translation>San Gallo</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Schaffhausen</masterLabel>
+        <translation>Sciaffusa</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Solothurn</masterLabel>
+        <translation>Soletta</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Schwyz</masterLabel>
+        <translation>Svitto</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Thurgau</masterLabel>
+        <translation>Turgovia</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ticino</masterLabel>
+        <translation>Ticino</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Uri</masterLabel>
+        <translation>Uri</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vaud</masterLabel>
+        <translation>Vaud</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Valais</masterLabel>
+        <translation>Vallese</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Zug</masterLabel>
+        <translation>Zugo</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Zürich</masterLabel>
+        <translation>Zurigo</translation>
+    </picklistValues>
+</CustomFieldTranslation>

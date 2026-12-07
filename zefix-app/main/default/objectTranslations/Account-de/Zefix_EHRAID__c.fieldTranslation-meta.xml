@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help
+  >ID des Eidgenössischen Amts für das Handelsregister (EHRA) in Zefix. Stabiler Schlüssel für den Zefix-Link und den Abgleich.</help>
+    <label>Zefix EHRA-ID</label>
+    <name>Zefix_EHRAID__c</name>
+</CustomFieldTranslation>

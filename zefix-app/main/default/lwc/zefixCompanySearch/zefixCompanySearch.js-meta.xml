@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>67.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>Zefix Company Search</masterLabel>
+    <description
+  >Search box with hit list for the Swiss commercial register. Searches Zefix, loads the selected company right away and returns EHRAID, UID, name and the detail JSON to the flow.</description>
+    <targets>
+        <target>lightning__FlowScreen</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__FlowScreen">
+            <property
+        name="companyName"
+        type="String"
+        label="Business Name (prefill)"
+        description="E.g. the Account name. Put into the search box."
+        role="inputOnly"
+      />
+            <property
+        name="uid"
+        type="String"
+        label="UID (prefill)"
+        description="E.g. Zefix_UID__c of the Account. A valid UID (CHE-xxx.xxx.xxx) takes precedence over the name and loads the entry directly. Old CH format and empty values fall back to the name search."
+        role="inputOnly"
+      />
+            <property
+        name="autoSearch"
+        type="Boolean"
+        label="Search Immediately"
+        description="Starts the search when the screen opens if a business name is prefilled."
+        default="false"
+        role="inputOnly"
+      />
+            <property
+        name="activeOnly"
+        type="Boolean"
+        label="Active Companies Only (prefill)"
+        default="true"
+        role="inputOnly"
+      />
+            <property
+        name="label"
+        type="String"
+        label="Label"
+        description="Leave empty for the translated default text."
+        role="inputOnly"
+      />
+            <property
+        name="required"
+        type="Boolean"
+        label="Selection Required"
+        description="Blocks Next until a company is selected and loaded."
+        default="true"
+        role="inputOnly"
+      />
+            <property
+        name="messageWhenValueMissing"
+        type="String"
+        label="Error Message Without Selection"
+        description="Leave empty for the translated default text."
+        role="inputOnly"
+      />
+            <property
+        name="namedCredential"
+        type="String"
+        label="Named Credential"
+        description="API name of the Named Credential. Empty = ZefixRestApi."
+        role="inputOnly"
+      />
+            <property
+        name="searchTerm"
+        type="String"
+        label="Search Term"
+        role="outputOnly"
+      />
+            <property
+        name="selectedEhraid"
+        type="String"
+        label="Selected EHRAID"
+        role="outputOnly"
+      />
+            <property
+        name="selectedUid"
+        type="String"
+        label="Selected UID"
+        description="Formatted as CHE-xxx.xxx.xxx."
+        role="outputOnly"
+      />
+            <property
+        name="selectedName"
+        type="String"
+        label="Selected Business Name"
+        role="outputOnly"
+      />
+            <property
+        name="detailJson"
+        type="String"
+        label="Zefix Detail (JSON)"
+        description="Full commercial register entry of the selected company. Input for 'Zefix Compare' and 'Zefix: Update Account'."
+        role="outputOnly"
+      />
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>
